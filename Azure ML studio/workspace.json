@@ -1,0 +1,5 @@
+{
+    "subscription_id": "your subscription_id from azure ML portal",
+    "resource_group": "your resource group name from azure ML portal", 
+    "workspace_name": "your workspace name from azure ML portal"  
+}
